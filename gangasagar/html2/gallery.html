@@ -1,0 +1,1479 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GANGASAGAR MELA — The Sacred Confluence of Spirituality & Heritage</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel Decorative, Playfair Display, & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+       <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+	 <link href="css/style.css" type="text/css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                        festive: ['"Cinzel Decorative"', 'serif'],
+                    },
+                    colors: {
+                        maroon: {
+                            800: '#6b141a',
+                            900: '#4a0b10',
+                            950: '#2d0508',
+                        },
+                        saffron: {
+                            400: '#fb923c',
+                            500: '#f97316',
+                            600: '#ea580c',
+                            700: '#c2410c',
+                        },
+                        turmeric: {
+                            100: '#fef9c3',
+                            300: '#fde047',
+                            400: '#facc15',
+                            500: '#eab308',
+                            600: '#ca8a04',
+                        },
+                        parchment: {
+                            50: '#fffdf7',
+                            100: '#fef7e5',
+                            200: '#fdedc8',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+       
+    </style>
+</head>
+<body class="antialiased selection:bg-amber-400 selection:text-maroon-950">
+     <div class="marigold-garland-bar" aria-hidden="true"></div>
+    <div class="bg-maroon-950 text-amber-200 text-xs sm:text-sm py-2 px-4 border-b border-amber-500/35">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2.5">
+            <!-- Left: Helpline & Tagline -->
+            <div class="flex flex-wrap items-center gap-3">
+                <span class="inline-flex items-center gap-1.5">
+                    <span class="inline-block w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+                      <a href="tel:18003453600" class="btn btn-outline-light btn-lg rounded-pill px-4 fw-semibold">
+                   📞 Helpline: 1800-345-3600
+                </a>
+                </span>
+                <span class="hidden md:inline text-amber-400/50">|</span>
+                <span class="text-amber-300/95 font-medium">
+                 
+                </span>
+            </div>
+
+            <!-- Right: Language Switcher (Replaced "Sagar Island, West Bengal") + Social Media Links -->
+            <div class="flex items-center gap-3 sm:gap-4">
+                <!-- Language Switcher: বাংলা | English | हिन्दी -->
+                <div id="langSwitcher" class="inline-flex items-center bg-maroon-900 border border-amber-400/40 rounded-full px-2.5 py-0.5 text-xs font-semibold">
+                    <button type="button" data-lang="bn" onclick="setLanguage('bn', this)" class="lang-btn px-1.5 py-0.5 rounded text-amber-200 hover:text-amber-300 transition cursor-pointer">
+                        বাংলা
+                    </button>
+                    <span class="text-amber-400/50 mx-0.5">|</span>
+                    <button type="button" data-lang="en" onclick="setLanguage('en', this)" class="lang-btn px-1.5 py-0.5 rounded bg-amber-400 text-maroon-950 font-bold transition cursor-pointer">
+                        English
+                    </button>
+                    <span class="text-amber-400/50 mx-0.5">|</span>
+                    <button type="button" data-lang="hi" onclick="setLanguage('hi', this)" class="lang-btn px-1.5 py-0.5 rounded text-amber-200 hover:text-amber-300 transition cursor-pointer">
+                        हिन्दी
+                    </button>
+                </div>
+
+                <!-- Social Media Section -->
+                <div class="flex items-center gap-1.5" aria-label="Social Media">
+                    <a href="#social-facebook" onclick="notifySocial('Facebook')" title="Facebook" class="w-6 h-6 rounded-full bg-maroon-800 hover:bg-amber-400 text-amber-200 hover:text-maroon-950 flex items-center justify-center transition">
+                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"></path></svg>
+                    </a>
+                    <a href="#social-x" onclick="notifySocial('X / Twitter')" title="X (Twitter)" class="w-6 h-6 rounded-full bg-maroon-800 hover:bg-amber-400 text-amber-200 hover:text-maroon-950 flex items-center justify-center transition">
+                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+                    </a>
+                    <a href="#social-youtube" onclick="notifySocial('YouTube')" title="YouTube" class="w-6 h-6 rounded-full bg-maroon-800 hover:bg-amber-400 text-amber-200 hover:text-maroon-950 flex items-center justify-center transition">
+                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    </a>
+                    <a href="#social-instagram" onclick="notifySocial('Instagram')" title="Instagram" class="w-6 h-6 rounded-full bg-maroon-800 hover:bg-amber-400 text-amber-200 hover:text-maroon-950 flex items-center justify-center transition">
+                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =================================================================
+         STICKY ORNATE HEADER & DROPDOWN NAVIGATION
+         ================================================================= -->
+    <header class="sticky top-0 z-40 bg-maroon-900/95 backdrop-blur-md border-b-2 border-amber-500/60 shadow-xl">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20 gap-3">
+                <!-- Brand Emblem -->
+                <a href="#home" class="flex items-center gap-2.5 group shrink-0">
+                    <div class="relative w-10 h-10 sm:w-11 sm:h-11 flex items-center justify-center rounded-full bg-gradient-to-br from-amber-300 via-orange-500 to-maroon-800 p-0.5 shadow-lg">
+                        <div class="w-full h-full rounded-full bg-maroon-950 flex items-center justify-center overflow-hidden">
+                            <svg viewBox="0 0 400 400" class="w-9 h-9 text-amber-400 mandala-rotate-cw">
+                                <use href="#sacred-mandala-symbol" />
+                            </svg>
+                            <span class="absolute text-base">🪔</span>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="block font-festive text-lg sm:text-xl text-amber-300 leading-none tracking-wider group-hover:text-amber-200 transition">
+                            GANGASAGAR MELA
+                        </span>
+                        <span class="block text-[9px] sm:text-[10px] text-amber-100/80 tracking-widest uppercase mt-0.5">
+                            Sacred Confluence Portal
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Dropdown Navigation -->
+                <nav id="desktopNav" class="hidden xl:flex items-center flex-wrap gap-1 text-xs font-semibold text-amber-100">
+                        <!-- 6. History -->
+                    <div class="relative dropdown-item">
+                        <button type="button" onclick="toggleDropdown(this)" class="dropdown-trigger flex items-center gap-1 px-2.5 py-1.5 rounded-lg hover:bg-maroon-800 hover:text-amber-300 transition cursor-pointer">
+                            <span><i class="fa-solid fa-compass text-warning me-1"></i>History</span>
+                            <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div class="dropdown-panel hidden absolute left-0 mt-1.5 w-52 rounded-xl bg-maroon-950 border border-amber-400/50 shadow-2xl py-1.5 z-50">
+                            <a href="#about" class="block px-3.5 py-2 hover:bg-maroon-800 hover:text-amber-300"> <i class="fa-solid fa-scroll"></i> History &amp; Legend</a>
+                            <a href="#about" class="block px-3.5 py-2 hover:bg-maroon-800 hover:text-amber-300">  <i class="fa-solid fa-place-of-worship"></i>Attractions</a>
+                            <a href="#about" class="block px-3.5 py-2 hover:bg-maroon-800 hover:text-amber-300">  <i class="fa-solid fa-helicopter"></i> GS in Drone View</a>
+                        </div>
+                    </div>
+
+                    <!-- 2. Gallery -->
+                    <div class="relative dropdown-item">
+                        <button type="button" onclick="toggleDropdown(this)" class="dropdown-trigger flex items-center gap-1 px-2.5 py-1.5 rounded-lg hover:bg-maroon-800 hover:text-amber-300 transition cursor-pointer">
+                            <span> <i class="fa-solid fa-photo-film text-warning me-1"></i> Media &amp; Live</span>
+                            <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div class="dropdown-panel hidden absolute left-0 mt-1.5 w-48 rounded-xl bg-maroon-950 border border-amber-400/50 shadow-2xl py-1.5 z-50">
+                            <a href="#culture" class="block px-3.5 py-2 hover:bg-maroon-800 hover:text-amber-300"> <i class="fa-solid fa-images"></i> Photo Gallery</a>
+                            <a href="#culture" class="block px-3.5 py-2 hover:bg-maroon-800 hover:text-amber-300">   <i class="fa-solid fa-clapperboard"></i> Audio Visual</a>
+                            <a href="#culture" class="block px-3.5 py-2 hover:bg-maroon-800 hover:text-amber-300">  <i class="fa-solid fa-tower-broadcast text-danger"></i> Live Streaming</a>
+                        </div>
+                    </div>
+
+                    <!-- 3. Audio Visual -->
+                    <div class="relative dropdown-item">
+                        <button type="button" onclick="toggleDropdown(this)" class="dropdown-trigger flex items-center gap-1 px-2.5 py-1.5 rounded-lg hover:bg-maroon-800 hover:text-amber-300 transition cursor-pointer">
+                            <span> <i class="fa-solid fa-water text-warning me-1"></i> Pilgrim Guide</span>
+                            <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div class="dropdown-panel hidden absolute left-0 mt-1.5 w-48 rounded-xl bg-maroon-950 border border-amber-400/50 shadow-2xl py-1.5 z-50">
+                            <a href="#How to Reach" class="block px-3.5 py-2 hover:bg-maroon-800 hover:text-amber-300"> <i class="fa-solid fa-ferry"></i> How to Reach</a>
+                            <a href="#Tide Timing" class="block px-3.5 py-2 hover:bg-maroon-800 hover:text-amber-300"> <i class="fa-solid fa-clock"></i> Tide Timing</a>
+                            <a href="#Facilities" class="block px-3.5 py-2 hover:bg-maroon-800 hover:text-amber-300">  <i class="fa-solid fa-hand-holding-medical"></i> Facilities</a>
+                              <a href="#Facilities" class="block px-3.5 py-2 hover:bg-maroon-800 hover:text-amber-300"> <i class="fa-solid fa-bed"></i> Accommodation </a>
+						</div>
+                    </div>
+
+                    <!-- 4. GS in Drone view -->
+                    <div class="relative dropdown-item">
+                        <button type="button" onclick="toggleDropdown(this)" class="dropdown-trigger flex items-center gap-1 px-2.5 py-1.5 rounded-lg hover:bg-maroon-800 hover:text-amber-300 transition cursor-pointer">
+                            <span> <i class="fa-solid fa-hands-praying text-warning me-1"></i> Mela Services</span>
+                            <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div class="dropdown-panel hidden absolute left-0 mt-1.5 w-52 rounded-xl bg-maroon-950 border border-amber-400/50 shadow-2xl py-1.5 z-50">
+                            <a href="#ashram" class="block px-3.5 py-2 hover:bg-maroon-800 hover:text-amber-300"> <i class="fa-solid fa-calendar-days"></i> Events &amp; Puja Schedule</a>
+                            <a href="#travel" class="block px-3.5 py-2 hover:bg-maroon-800 hover:text-amber-300">  <i class="fa-solid fa-people-carry-box"></i> NGO Services</a>
+                            <a href="#ashram" class="block px-3.5 py-2 hover:bg-maroon-800 hover:text-amber-300">   <i class="fa-solid fa-shield-halved"></i> Administrative Arrangement</a>
+                        </div>
+                    </div>
+
+         
+       <!-- 5. *Lost & Found -->
+                    <div class="relative dropdown-item">
+                        <button type="button" onclick="toggleDropdown(this)" class="dropdown-trigger flex items-center gap-1 px-2.5 py-1.5 rounded-lg hover:bg-maroon-800 text-amber-300 transition cursor-pointer">
+                            <span>  <i class="fa-solid fa-person-circle-question text-danger me-1"></i> Lost &amp; Found</span>
+                            <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                      
+                    </div>
+                
+			
+				</nav>
+
+                <!-- Action Buttons: Gangasagar On Air (Booking) Button + Pushpanjali + Mobile Toggle -->
+                <div class="flex items-center gap-2 shrink-0">
+                    <button type="button" onclick="openOnAirBookingModal()"
+                        class="flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-gradient-to-r from-amber-400 via-orange-500 to-amber-500 hover:from-amber-300 hover:to-orange-400 text-maroon-950 font-bold text-xs shadow-lg shadow-orange-950/40 transition transform active:scale-95 cursor-pointer">
+                        <span>🎙️</span>
+                        <span>Gangasagar On Air (Booking)</span>
+                    </button>
+
+                 
+
+                    <button type="button" onclick="toggleMobileMenu()" class="xl:hidden p-2 rounded-xl bg-maroon-800 text-amber-200 hover:bg-maroon-700 border border-amber-500/30 cursor-pointer" aria-label="Toggle Menu">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation Drawer -->
+        <div id="mobileMenu" class="hidden xl:hidden bg-maroon-950 border-t border-amber-500/30 px-4 pt-3 pb-6 space-y-1.5 text-amber-100 text-sm font-medium max-h-[80vh] overflow-y-auto custom-scroll">
+            <div class="mobile-dd">
+                <button type="button" onclick="toggleMobileDropdown(this)" class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-maroon-800 cursor-pointer">
+                    <span>Events</span><span>▾</span>
+                </button>
+                <div class="hidden pl-6 pr-2 py-1 space-y-1 text-xs text-amber-200/85">
+                    <a href="#schedule" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Makar Sankranti Snan</a>
+                    <a href="#schedule" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Samudra &amp; Ganga Aarati</a>
+                </div>
+            </div>
+
+            <div class="mobile-dd">
+                <button type="button" onclick="toggleMobileDropdown(this)" class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-maroon-800 cursor-pointer">
+                    <span>Gallery</span><span>▾</span>
+                </button>
+                <div class="hidden pl-6 pr-2 py-1 space-y-1 text-xs text-amber-200/85">
+                    <a href="#culture" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Photo Gallery</a>
+                    <a href="#culture" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Sand Art &amp; Terracotta</a>
+                </div>
+            </div>
+
+            <div class="mobile-dd">
+                <button type="button" onclick="toggleMobileDropdown(this)" class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-maroon-800 cursor-pointer">
+                    <span>Audio Visual</span><span>▾</span>
+                </button>
+                <div class="hidden pl-6 pr-2 py-1 space-y-1 text-xs text-amber-200/85">
+                    <a href="#culture" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Documentary Films</a>
+                    <a href="#schedule" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Aarati &amp; Bhajan Audio</a>
+                </div>
+            </div>
+
+            <div class="mobile-dd">
+                <button type="button" onclick="toggleMobileDropdown(this)" class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-maroon-800 cursor-pointer">
+                    <span>GS in Drone view</span><span>▾</span>
+                </button>
+                <div class="hidden pl-6 pr-2 py-1 space-y-1 text-xs text-amber-200/85">
+                    <a href="#ashram" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Confluence Aerial View</a>
+                    <a href="#travel" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Mela Ground Panorama</a>
+                </div>
+            </div>
+
+            <div class="mobile-dd">
+                <button type="button" onclick="toggleMobileDropdown(this)" class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-maroon-800 cursor-pointer">
+                    <span>GS Attractions</span><span>▾</span>
+                </button>
+                <div class="hidden pl-6 pr-2 py-1 space-y-1 text-xs text-amber-200/85">
+                    <a href="#ashram" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Kapil Muni Temple</a>
+                    <a href="#ashram" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Ganga-Sagar Sangam</a>
+                </div>
+            </div>
+
+            <div class="mobile-dd">
+                <button type="button" onclick="toggleMobileDropdown(this)" class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-maroon-800 cursor-pointer">
+                    <span>History</span><span>▾</span>
+                </button>
+                <div class="hidden pl-6 pr-2 py-1 space-y-1 text-xs text-amber-200/85">
+                    <a href="#about" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">King Sagar &amp; Bhagiratha</a>
+                    <a href="#about" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Sage Kapil Muni Legend</a>
+                </div>
+            </div>
+
+            <div class="mobile-dd">
+                <button type="button" onclick="toggleMobileDropdown(this)" class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-maroon-800 cursor-pointer">
+                    <span>How to Reach</span><span>▾</span>
+                </button>
+                <div class="hidden pl-6 pr-2 py-1 space-y-1 text-xs text-amber-200/85">
+                    <a href="#travel" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">By Train, Bus &amp; Ferry</a>
+                    <a href="#travel" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Island Shuttle Guide</a>
+                </div>
+            </div>
+
+            <div class="mobile-dd">
+                <button type="button" onclick="toggleMobileDropdown(this)" class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-maroon-800 cursor-pointer">
+                    <span>Tide Timing</span><span>▾</span>
+                </button>
+                <div class="hidden pl-6 pr-2 py-1 space-y-1 text-xs text-amber-200/85">
+                    <a href="#schedule" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">High &amp; Low Tide Chart</a>
+                    <a href="#travel" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Ferry Tide Advisory</a>
+                </div>
+            </div>
+
+            <div class="mobile-dd">
+                <button type="button" onclick="toggleMobileDropdown(this)" class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-maroon-800 cursor-pointer">
+                    <span>Accommodation (Pilgrim shed/ Payment)</span><span>▾</span>
+                </button>
+                <div class="hidden pl-6 pr-2 py-1 space-y-1 text-xs text-amber-200/85">
+                    <a href="#travel" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Pilgrim Sheds</a>
+                    <a href="#travel" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Online Booking &amp; Payment</a>
+                </div>
+            </div>
+
+            <div class="mobile-dd">
+                <button type="button" onclick="toggleMobileDropdown(this)" class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-maroon-800 cursor-pointer">
+                    <span>Facilities</span><span>▾</span>
+                </button>
+                <div class="hidden pl-6 pr-2 py-1 space-y-1 text-xs text-amber-200/85">
+                    <a href="#travel" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">24×7 Medical Camps</a>
+                    <a href="#travel" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Bandhan QR Wristbands</a>
+                </div>
+            </div>
+
+            <div class="mobile-dd">
+                <button type="button" onclick="toggleMobileDropdown(this)" class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-maroon-800 cursor-pointer">
+                    <span>NGO Services</span><span>▾</span>
+                </button>
+                <div class="hidden pl-6 pr-2 py-1 space-y-1 text-xs text-amber-200/85">
+                    <a href="#travel" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Annadan &amp; Prasad Seva</a>
+                    <a href="#travel" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Volunteer Helpdesks</a>
+                </div>
+            </div>
+
+            <div class="mobile-dd">
+                <button type="button" onclick="toggleMobileDropdown(this)" class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-maroon-800 cursor-pointer">
+                    <span>Administrative Arrangement</span><span>▾</span>
+                </button>
+                <div class="hidden pl-6 pr-2 py-1 space-y-1 text-xs text-amber-200/85">
+                    <a href="#travel" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Mega Control Room</a>
+                    <a href="#travel" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Police &amp; Disaster Security</a>
+                </div>
+            </div>
+
+            <div class="mobile-dd">
+                <button type="button" onclick="toggleMobileDropdown(this)" class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-maroon-800 cursor-pointer">
+                    <span>Live Streaming</span><span>▾</span>
+                </button>
+                <div class="hidden pl-6 pr-2 py-1 space-y-1 text-xs text-amber-200/85">
+                    <a href="#schedule" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Live Samudra Aarati</a>
+                    <a href="#ashram" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Kapil Muni Temple Live</a>
+                </div>
+            </div>
+
+            <div class="mobile-dd">
+                <button type="button" onclick="toggleMobileDropdown(this)" class="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-maroon-800 text-amber-300 cursor-pointer">
+                    <span>*Lost &amp; Found</span><span>▾</span>
+                </button>
+                <div class="hidden pl-6 pr-2 py-1 space-y-1 text-xs text-amber-200/85">
+                    <a href="#travel" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Missing Person Desk</a>
+                    <a href="#travel" onclick="toggleMobileMenu()" class="block py-1 hover:text-amber-300">Lost Belongings Portal</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Decorative Scalloped Alpana Border -->
+    <div class="alpana-border-bottom bg-amber-100"></div>
+
+ <!-- ==========================================================================
+         MAIN GALLERY SECTION
+         ========================================================================== -->
+
+    <!-- ==========================================================================
+         MAIN GALLERY SECTION
+         ========================================================================== -->
+    <section class="gallery-section">
+        <div class="container-box">
+
+            <!-- Section Header -->
+            <div class="gallery-header">
+                <span class="gallery-badge">
+                    <i class="bi bi-images"></i> Visual Chronicles
+                </span>
+                <h1 class="gallery-title">Gangasagar Mela Moments</h1>
+                <p class="gallery-subtitle">
+                    Explore sacred rituals, vibrant cultural evenings, breathtaking aerial panoramas, and world-class pilgrim facilities. Select a category tab below to filter the gallery.
+                </p>
+            </div>
+
+            <!-- Category Tabs Bar (Navbar Toggle on Mobile) -->
+            <div class="tabs-nav-container" id="tabsNavContainer">
+                <button
+                    type="button"
+                    class="mobile-tab-toggle"
+                    id="mobileTabToggle"
+                    aria-expanded="false"
+                    aria-controls="categoryTabs"
+                    aria-label="Toggle gallery categories"
+                >
+                    <span class="mobile-toggle-left">
+                        <i class="bi bi-grid-fill" id="mobileToggleIcon" style="color: var(--saffron);"></i>
+                        <span class="mobile-toggle-label" id="mobileToggleLabel">All Moments</span>
+                    </span>
+                    <span class="mobile-toggle-right">
+                        <span class="tab-count" id="mobileToggleCount">9</span>
+                        <span class="mobile-toggle-chevron">
+                            <i class="bi bi-chevron-down"></i>
+                        </span>
+                    </span>
+                </button>
+
+                <div
+                    class="category-tabs"
+                    id="categoryTabs"
+                    role="tablist"
+                    aria-label="Gallery Categories"
+                >
+                    <!-- Tabs are dynamically rendered via JavaScript -->
+                </div>
+            </div>
+
+            <!-- Multi-Column Interactive Slider Wrapper -->
+            <div class="slider-wrapper" id="sliderContainer">
+
+                <!-- Previous Button -->
+                <button
+                    type="button"
+                    class="nav-arrow nav-prev"
+                    id="prevBtn"
+                    aria-label="Previous slides"
+                >
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+
+                <!-- Viewport & Sliding Track -->
+                <div class="slider-viewport" id="sliderViewport">
+                    <div class="slider-track" id="sliderTrack">
+                        <!-- Slide cards are dynamically injected here -->
+                    </div>
+                </div>
+
+                <!-- Next Button -->
+                <button
+                    type="button"
+                    class="nav-arrow nav-next"
+                    id="nextBtn"
+                    aria-label="Next slides"
+                >
+                    <i class="bi bi-chevron-right"></i>
+                </button>
+
+            </div>
+
+            <!-- Bottom Slider Controls: Counter, Pagination Dots & Auto-Slide Toggle -->
+            <div class="bottom-controls">
+                <div class="slide-counter" id="slideCounterText">
+                    Showing 1–3 of 9 photos
+                </div>
+
+                <!-- Pagination Dots -->
+                <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Slide pagination"></div>
+
+                <!-- Auto-Slide Toggle Button -->
+                <button
+                    type="button"
+                    class="autoplay-btn"
+                    id="autoplayToggle"
+                    title="Toggle Auto-Slide"
+                >
+                    <span class="autoplay-dot" id="autoplayDot"></span>
+                    <span id="autoplayLabel">Auto-Slide: On</span>
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         LIGHTBOX / FULL PREVIEW MODAL
+         ========================================================================== -->
+    <div
+        id="imageLightboxModal"
+        class="lightbox-backdrop"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="lightboxModalTitle"
+        aria-hidden="true"
+    >
+        <div class="lightbox-dialog" id="lightboxDialog">
+
+            <!-- Modal Image Preview Area -->
+            <div class="lightbox-media">
+                <img id="lightboxImage" src="" alt="Preview">
+
+                <!-- Close Button -->
+                <button
+                    type="button"
+                    id="lightboxCloseBtn"
+                    class="lightbox-close"
+                    aria-label="Close"
+                >
+                    <i class="bi bi-x-lg"></i>
+                </button>
+
+                <!-- Modal Prev/Next Arrows -->
+                <button
+                    type="button"
+                    class="lightbox-nav lightbox-prev"
+                    id="modalPrevBtn"
+                    aria-label="Previous image"
+                >
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+                <button
+                    type="button"
+                    class="lightbox-nav lightbox-next"
+                    id="modalNextBtn"
+                    aria-label="Next image"
+                >
+                    <i class="bi bi-chevron-right"></i>
+                </button>
+            </div>
+
+            <!-- Modal Details Body -->
+            <div class="lightbox-body">
+                <div class="lightbox-meta">
+                    <span class="lightbox-category" id="lightboxCategory">
+                        Category
+                    </span>
+                    <span class="lightbox-location" id="lightboxDate">
+                        <i class="bi bi-geo-alt-fill"></i> Sagar Island, West Bengal
+                    </span>
+                </div>
+                <h4 class="lightbox-title" id="lightboxModalTitle">Image Title</h4>
+                <p class="lightbox-desc" id="lightboxDescription">
+                    Full description appears here.
+                </p>
+            </div>
+
+        </div>
+    </div>
+	
+	  <!-- =================================================================
+         TRADITIONAL MAROON & GOLD FOOTER
+         ================================================================= -->
+    <footer class="bg-maroon-950 text-amber-100/85 border-t-4 border-amber-500 pt-12 pb-8 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-amber-500/25">
+                <div>
+                    <div class="flex items-center gap-2.5 mb-3">
+                        <span class="text-2xl">🪔</span>
+                        <span class="font-festive text-2xl text-amber-300">GANGASAGAR MELA</span>
+                    </div>
+                    <p class="text-sm text-amber-100/75 leading-relaxed">
+                        Celebrating Bengal’s timeless spiritual heritage, intricate Mandala artistry, and the sacred Makar Sankranti pilgrimage at Sagar Island.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-serif font-bold text-amber-300 text-base mb-3">Quick Navigation</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#home" class="hover:text-amber-300 transition">Home &amp; Live Aarati</a></li>
+                        <li><a href="#schedule" class="hover:text-amber-300 transition">Makar Sankranti Snan Schedule</a></li>
+                        <li><a href="#ashram" class="hover:text-amber-300 transition">Kapil Muni Temple Darshan</a></li>
+                        <li><a href="#travel" class="hover:text-amber-300 transition">Travel &amp; Ferry Guide</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-serif font-bold text-amber-300 text-base mb-3">24x7 Mela Helplines</h4>
+                    <p class="text-sm mb-1"><i class="bi bi-telephone-fill text-warning me-2"></i>Mela Control Room: <strong>1800-345-3600</strong></p>
+                    <p class="text-sm mb-3"><i class="bi bi-shield-fill-exclamation text-danger me-2"></i>Police / NDRF Emergency: <strong>112</strong></p>
+                    <button type="button" onclick="openOnAirBookingModal()" class="px-4 py-2 rounded-full bg-amber-400 text-maroon-950 font-bold text-xs hover:bg-amber-300 transition cursor-pointer">
+                        Gangasagar On Air (Booking)
+                    </button>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-amber-200/65">
+                <p>©2026 Government of West Bengal. All rights reserved. </p>
+                
+            </div>
+        </div>
+    </footer>
+
+    <!-- =================================================================
+         GANGASAGAR ON AIR (BOOKING) POPUP MODAL
+         ================================================================= -->
+    <div id="onAirBookingModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-xs p-4" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+        <div class="relative w-full max-w-lg rounded-3xl bg-maroon-950 text-amber-50 border-2 border-amber-400/70 shadow-2xl p-6 sm:p-8">
+            <button type="button" onclick="closeOnAirBookingModal()" aria-label="Close Booking Popup"
+                class="absolute top-4 right-4 w-9 h-9 rounded-full bg-maroon-800 hover:bg-maroon-700 text-amber-200 flex items-center justify-center font-bold cursor-pointer">
+                ✕
+            </button>
+
+            <div class="text-center mb-5">
+                <span class="inline-block px-3 py-1 rounded-full bg-amber-400/20 border border-amber-400/40 text-amber-300 text-xs font-bold uppercase tracking-wider mb-2">
+                   Gangasagar On Air 
+                </span>
+                <h3 id="bookingModalTitle" class="font-festive text-2xl sm:text-3xl text-amber-300">
+                    Gangasagar On Air (Booking)
+                </h3>
+                <p class="text-xs sm:text-sm text-amber-100/80 mt-1">
+                    Book a broadcast slot, pilgrim message, or cultural/annadan announcement on Gangasagar On Air.
+                </p>
+            </div>
+
+            <form id="onAirBookingForm" onsubmit="submitOnAirBooking(event)" class="space-y-3.5 text-sm">
+                <div>
+                    <label class="block text-amber-200 font-semibold mb-1">Full Name / Pilgrim or Organization</label>
+                    <input type="text" required placeholder="Enter your name"
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-maroon-900 border border-amber-400/35 text-white placeholder-amber-200/40 focus:outline-none focus:border-amber-400">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-amber-200 font-semibold mb-1">Mobile Number</label>
+                        <input type="tel" required placeholder="+91 98XXXXXXXX"
+                            class="w-full px-3.5 py-2.5 rounded-xl bg-maroon-900 border border-amber-400/35 text-white placeholder-amber-200/40 focus:outline-none focus:border-amber-400">
+                    </div>
+                    <div>
+                        <label class="block text-amber-200 font-semibold mb-1">Preferred Date</label>
+                        <input type="date" required value="2027-01-14"
+                            class="w-full px-3.5 py-2.5 rounded-xl bg-maroon-900 border border-amber-400/35 text-white focus:outline-none focus:border-amber-400">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-amber-200 font-semibold mb-1">Select Service Package</label>
+                        <select class="w-full px-3.5 py-2.5 rounded-xl bg-maroon-900 border border-amber-400/35 text-white focus:outline-none focus:border-amber-400">
+                            <option>Gangasagar On Air </option>
+                            <option>Bhajan / Folk Performance</option>
+                            <option>NGO / Annadan Announcement</option>
+                            
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-amber-200 font-semibold mb-1">Time Slot</label>
+                        <select class="w-full px-3.5 py-2.5 rounded-xl bg-maroon-900 border border-amber-400/35 text-white focus:outline-none focus:border-amber-400">
+                            <option>06:00 AM – 09:00 AM</option>
+                            <option>10:00 AM – 01:00 PM</option>
+                            <option>02:00 PM – 05:00 PM</option>
+                            <option>05:30 PM – 08:30 PM</option>
+                        </select>
+                    </div>
+                </div>
+				
+				    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-amber-200 font-semibold mb-1">Number of Pilgrims</label>
+                        <select class="w-full px-3.5 py-2.5 rounded-xl bg-maroon-900 border border-amber-400/35 text-white focus:outline-none focus:border-amber-400">
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                            
+                        </select>
+                    </div>
+                   <div>
+                        <label class="block text-amber-200 font-semibold mb-1">ID Proof (Aadhaar / Voter ID)</label>
+                        <input type="text" required="" placeholder="XXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl bg-maroon-900 border border-amber-400/35 text-white placeholder-amber-200/40 focus:outline-none focus:border-amber-400">
+                    </div>
+                </div>
+             
+                <div>
+                    <label class="block text-amber-200 font-semibold mb-1">Mail</label>
+                     <input type="text" required="" placeholder="Mail" class="w-full px-3.5 py-2.5 rounded-xl bg-maroon-900 border border-amber-400/35 text-white placeholder-amber-200/40 focus:outline-none focus:border-amber-400">
+                </div>
+                      <div class="alert alert-warning mt-3 mb-0 small">
+              <i class="fa-solid fa-circle-info me-1"></i>Notification will be sent via email..
+            </div>
+                <div class="pt-2 flex items-center justify-end gap-3">
+                    <button type="button" onclick="closeOnAirBookingModal()" class="px-4 py-2.5 rounded-xl bg-maroon-800 hover:bg-maroon-700 text-amber-200 font-semibold cursor-pointer">
+                        Cancel
+                    </button>
+                    <button type="submit" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-300 hover:to-orange-400 text-maroon-950 font-bold shadow-lg cursor-pointer">
+                        Confirm Booking
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+	 
+ <script>
+ /**
+         * ==========================================================================
+         * Home_Page SECTION
+         * ==========================================================================
+         */
+        let aaratiRunning = true;
+        let speedStates = [
+            { label: 'Speed: Normal', duration: '5.5s' },
+            { label: 'Speed: Fast', duration: '3.4s' },
+            { label: 'Speed: Gentle', duration: '8.2s' }
+        ];
+        let currentSpeedIdx = 0;
+
+        /**
+         * Show Toast Helper
+         */
+        function showSacredToast(message) {
+            const toast = document.getElementById('sacredToast');
+            toast.textContent = message;
+            toast.classList.remove('opacity-0');
+            toast.classList.add('opacity-100');
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => {
+                toast.classList.remove('opacity-100');
+                toast.classList.add('opacity-0');
+            }, 3400);
+        }
+
+        /**
+         * Desktop Dropdown Toggle & Outside Click Close
+         */
+        function toggleDropdown(triggerBtn) {
+            const parent = triggerBtn.closest('.dropdown-item');
+            const panel = parent.querySelector('.dropdown-panel');
+            const isAlreadyOpen = !panel.classList.contains('hidden');
+
+            document.querySelectorAll('.dropdown-panel').forEach(p => p.classList.add('hidden'));
+            if (!isAlreadyOpen) {
+                panel.classList.remove('hidden');
+            }
+        }
+
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('.dropdown-item')) {
+                document.querySelectorAll('.dropdown-panel').forEach(p => p.classList.add('hidden'));
+            }
+        });
+
+        /**
+         * Mobile Dropdown Accordion Toggle
+         */
+        function toggleMobileDropdown(btn) {
+            const panel = btn.nextElementSibling;
+            panel.classList.toggle('hidden');
+        }
+
+        /**
+         * Toggle Mobile Navigation Drawer
+         */
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        /**
+         * Language Switcher (বাংলা | English | हिन्दी)
+         */
+        const langCopy = {
+            bn: {
+                title: 'গঙ্গাসাগর মেলা  আপনাকে স্বাগতম ',
+                subtitle: 'যেখানে মা গঙ্গা সাগরের সাথে মিলিত হন কপিল মুনির পবিত্র আশ্রমে। মকর সংক্রান্তির পুণ্যস্নান, সমুদ্র আরতি ও বাংলার লোকসংস্কৃতির মহামিলনে স্বাগতম।',
+                toast: 'ভাষা পরিবর্তন করা হয়েছে: বাংলা'
+            },
+            en: {
+                title: 'Welcome to Gangasagar Mela ',
+                subtitle: 'Where the sacred waters of River Ganga embrace the Bay of Bengal at Sage Kapil Muni’s hermitage. Experience Bengal’s grandest spiritual gathering of devotion, royal Makar Sankranti Snan, and timeless folk heritage.',
+                toast: 'Language switched to: English'
+            },
+            hi: {
+                title:' गंगासागर मेला  में आपका स्वागत है। ',
+                subtitle: 'जहाँ कपिल मुनि आश्रम के पावन संगम पर माँ गंगा सागर से मिलती हैं। मकर संक्रांति पुण्य स्नान, संध्या आरती और लोक संस्कृति के इस महापर्व में आपका स्वागत है।',
+                toast: 'भाषा बदली गई: हिन्दी'
+            }
+        };
+
+        function setLanguage(lang, btn) {
+            document.documentElement.lang = lang;
+            document.querySelectorAll('.lang-btn').forEach(b => {
+                b.classList.remove('bg-amber-400', 'text-maroon-950', 'font-bold');
+                b.classList.add('text-amber-200');
+            });
+            btn.classList.remove('text-amber-200');
+            btn.classList.add('bg-amber-400', 'text-maroon-950', 'font-bold');
+
+            const copy = langCopy[lang] || langCopy.en;
+            document.getElementById('heroTitle').innerHTML = copy.title;
+            document.getElementById('heroSubtitle').textContent = copy.subtitle;
+            showSacredToast(copy.toast);
+        }
+
+        function notifySocial(platform) {
+            showSacredToast(`Opening Gangasagar Mela official ${platform} page...`);
+        }
+
+        /**
+         * Gangasagar On Air (Booking) Popup Controls
+         */
+        function openOnAirBookingModal() {
+            const modal = document.getElementById('onAirBookingModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeOnAirBookingModal() {
+            const modal = document.getElementById('onAirBookingModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function submitOnAirBooking(e) {
+            e.preventDefault();
+            closeOnAirBookingModal();
+            e.target.reset();
+            showSacredToast('🎙️ Your Gangasagar On Air booking request has been confirmed!');
+        }
+
+        /**
+         * Cycle Panchapradip Aarati Rotation Speed
+         */
+        function cycleAaratiSpeed() {
+            currentSpeedIdx = (currentSpeedIdx + 1) % speedStates.length;
+            const state = speedStates[currentSpeedIdx];
+            document.documentElement.style.setProperty('--aarati-duration', state.duration);
+            document.getElementById('speedCycleBtn').textContent = state.label;
+        }
+
+        /**
+         * Play/Pause Hero Panchapradip Aarati Animation
+         */
+        function toggleHeroAarati() {
+            const svg = document.getElementById('heroPanchapradipSvg');
+            const btn = document.getElementById('heroAaratiToggle');
+            aaratiRunning = !aaratiRunning;
+            if (aaratiRunning) {
+                svg.classList.remove('paused-aarati');
+                btn.textContent = 'Pause';
+            } else {
+                svg.classList.add('paused-aarati');
+                btn.textContent = 'Resume';
+            }
+        }
+
+        /**
+         * Filter Schedule Cards by Category
+         */
+        function filterSchedule(category, btn) {
+            document.querySelectorAll('.sched-tab').forEach(tab => {
+                tab.classList.remove('bg-maroon-950', 'text-amber-300', 'font-bold');
+                tab.classList.add('bg-white/20', 'text-white');
+            });
+            btn.classList.remove('bg-white/20', 'text-white');
+            btn.classList.add('bg-maroon-950', 'text-amber-300', 'font-bold');
+
+            document.querySelectorAll('.schedule-item').forEach(item => {
+                if (category === 'all' || item.getAttribute('data-cat') === category) {
+                    item.style.display = 'flex';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        /**
+         * Interactive Marigold & Rose Petal Shower (Pushpanjali)
+         */
+        const canvas = document.getElementById('petalCanvas');
+        const ctx = canvas.getContext('2d');
+        let petals = [];
+        let animatingPetals = false;
+
+        function resizePetalCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizePetalCanvas);
+        resizePetalCanvas();
+
+        function offerPushpanjali() {
+            const colors = ['#f97316', '#facc15', '#fb923c', '#ef4444', '#fde047'];
+            for (let i = 0; i < 70; i++) {
+                petals.push({
+                    x: Math.random() * canvas.width,
+                    y: -20 - Math.random() * 180,
+                    size: 7 + Math.random() * 8,
+                    speedY: 1.8 + Math.random() * 2.6,
+                    speedX: (Math.random() - 0.5) * 1.8,
+                    rotation: Math.random() * Math.PI * 2,
+                    rotSpeed: (Math.random() - 0.5) * 0.08,
+                    color: colors[Math.floor(Math.random() * colors.length)]
+                });
+            }
+
+            showSacredToast('🌺 Your sacred Pushpanjali has been offered at the lotus feet of Maa Ganga & Sage Kapil Muni!');
+
+            if (!animatingPetals) {
+                animatingPetals = true;
+                requestAnimationFrame(renderPetals);
+            }
+        }
+
+        function renderPetals() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let i = petals.length - 1; i >= 0; i--) {
+                const p = petals[i];
+                p.y += p.speedY;
+                p.x += p.speedX + Math.sin(p.y * 0.02) * 0.6;
+                p.rotation += p.rotSpeed;
+
+                ctx.save();
+                ctx.translate(p.x, p.y);
+                ctx.rotate(p.rotation);
+                ctx.fillStyle = p.color;
+                ctx.beginPath();
+                ctx.ellipse(0, 0, p.size, p.size * 0.58, 0, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+
+                if (p.y > canvas.height + 30) {
+                    petals.splice(i, 1);
+                }
+            }
+
+            if (petals.length > 0) {
+                requestAnimationFrame(renderPetals);
+            } else {
+                animatingPetals = false;
+            }
+        }
+    </script>
+
+    <script>
+        /**
+         * ==========================================================================
+         * GALLERY_Page SECTION
+         * ==========================================================================
+         */
+        const GALLERY_CATEGORIES = [
+            { id: 'all', label: 'All Moments', icon: 'bi-grid-fill' },
+            { id: 'sacred-snan', label: 'Sacred Snan & Temples', icon: 'bi-sunrise-fill' },
+            { id: 'cultural-events', label: 'Cultural Events', icon: 'bi-music-note-beamed' },
+            { id: 'aerial-views', label: 'Drone & Aerial Views', icon: 'bi-airplane-fill' },
+            { id: 'facilities', label: 'Pilgrim Facilities', icon: 'bi-shield-check' }
+        ];
+
+        const GALLERY_ITEMS = [
+            {
+                id: 1,
+                category: 'sacred-snan',
+                categoryLabel: 'Sacred Snan & Temples',
+                title: 'Makar Sankranti Dawn Snan',
+                shortDesc: 'Millions of devotees gather at the sacred confluence of the Ganga and Bay of Bengal at first light for the holy dip.',
+                location: 'Confluence Ghat, Sagar Island',
+                image: 'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=900&q=80'
+            },
+            {
+                id: 2,
+                category: 'sacred-snan',
+                categoryLabel: 'Sacred Snan & Temples',
+                title: 'Kapil Muni Temple Illumination',
+                shortDesc: 'The historic Kapil Muni Ashram glows in warm festive lights as evening prayers echo across the island.',
+                location: 'Kapil Muni Temple Complex',
+                image: 'https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=900&q=80'
+            },
+            {
+                id: 3,
+                category: 'cultural-events',
+                categoryLabel: 'Cultural Events',
+                title: 'Sagar Sandhya Maha Aarti',
+                shortDesc: 'Priests perform synchronized fire offerings with brass lamps, conch shells, and devotional chants along the shoreline.',
+                location: 'Main Beach Arena',
+                image: 'https://images.unsplash.com/photo-1544006659-f0b21884ce1d?auto=format&fit=crop&w=900&q=80'
+            },
+            {
+                id: 4,
+                category: 'aerial-views',
+                categoryLabel: 'Drone & Aerial Views',
+                title: 'Panorama of the Pilgrim Township',
+                shortDesc: 'Bird’s-eye aerial view showcasing the sprawling temporary tent city, illuminated pathways, and coastal ghats.',
+                location: 'Sector 1–5 Aerial Zone',
+                image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80'
+            },
+            {
+                id: 5,
+                category: 'facilities',
+                categoryLabel: 'Pilgrim Facilities',
+                title: '24/7 Medical & Emergency Camps',
+                shortDesc: 'Fully equipped mobile health units, ambulances, and trained medical volunteers ensuring pilgrim safety round the clock.',
+                location: 'Health Sector Plaza',
+                image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=80'
+            },
+            {
+                id: 6,
+                category: 'cultural-events',
+                categoryLabel: 'Cultural Events',
+                title: 'Bengal Folk Music & Baul Festival',
+                shortDesc: 'Traditional Baul singers and folk dancers captivate visitors with soulful melodies celebrating Bengal’s heritage.',
+                location: 'Sanskriti Mancha Stage',
+                image: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80'
+            },
+            {
+                id: 7,
+                category: 'sacred-snan',
+                categoryLabel: 'Sacred Snan & Temples',
+                title: 'Floating Diyas at Twilight',
+                shortDesc: 'Thousands of earthen oil lamps set afloat on the tranquil waters create a mesmerizing river of golden light.',
+                location: 'Ghat No. 2',
+                image: 'https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&w=900&q=80'
+            },
+            {
+                id: 8,
+                category: 'aerial-views',
+                categoryLabel: 'Drone & Aerial Views',
+                title: 'River Ferry & Vessel Corridor',
+                shortDesc: 'High-altitude view of coordinated ferry vessels transporting pilgrims smoothly across the Muriganga river.',
+                location: 'Kachuberia Jetty Point',
+                image: 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=900&q=80'
+            },
+            {
+                id: 9,
+                category: 'facilities',
+                categoryLabel: 'Pilgrim Facilities',
+                title: 'Eco-Friendly Pilgrim Rest Shelters',
+                shortDesc: 'Clean, well-lit modular rest dormitories, drinking water kiosks, and helpdesks built with sustainable materials.',
+                location: 'Pilgrim Camp Zone B',
+                image: 'https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=900&q=80'
+            }
+        ];
+
+        /**
+         * ==========================================================================
+         * VANILLA JS GALLERY SLIDER CONTROLLER
+         * ==========================================================================
+         */
+        class TabbedGallerySlider {
+            constructor() {
+                this.activeCategory = 'all';
+                this.filteredItems = GALLERY_ITEMS.slice();
+                this.currentIndex = 0;
+                this.slidesPerView = this.getSlidesPerView();
+                this.isAutoplay = true;
+                this.isMobileMenuOpen = false;
+                this.autoplayInterval = null;
+                this.autoplayDelay = 4200;
+                this.currentModalItemIndex = 0;
+                this.closeTimer = null;
+
+                this.tabsNavContainer = document.getElementById('tabsNavContainer');
+                this.mobileTabToggle = document.getElementById('mobileTabToggle');
+                this.mobileToggleIcon = document.getElementById('mobileToggleIcon');
+                this.mobileToggleLabel = document.getElementById('mobileToggleLabel');
+                this.mobileToggleCount = document.getElementById('mobileToggleCount');
+                this.tabsContainer = document.getElementById('categoryTabs');
+                this.sliderTrack = document.getElementById('sliderTrack');
+                this.sliderViewport = document.getElementById('sliderViewport');
+                this.sliderContainer = document.getElementById('sliderContainer');
+                this.prevBtn = document.getElementById('prevBtn');
+                this.nextBtn = document.getElementById('nextBtn');
+                this.dotsContainer = document.getElementById('sliderDots');
+                this.counterText = document.getElementById('slideCounterText');
+                this.autoplayToggle = document.getElementById('autoplayToggle');
+                this.autoplayDot = document.getElementById('autoplayDot');
+                this.autoplayLabel = document.getElementById('autoplayLabel');
+
+                this.lightboxModalEl = document.getElementById('imageLightboxModal');
+                this.lightboxCloseBtn = document.getElementById('lightboxCloseBtn');
+                this.lightboxImage = document.getElementById('lightboxImage');
+                this.lightboxCategory = document.getElementById('lightboxCategory');
+                this.lightboxDate = document.getElementById('lightboxDate');
+                this.lightboxTitle = document.getElementById('lightboxModalTitle');
+                this.lightboxDesc = document.getElementById('lightboxDescription');
+                this.modalPrevBtn = document.getElementById('modalPrevBtn');
+                this.modalNextBtn = document.getElementById('modalNextBtn');
+
+                this.init();
+            }
+
+            init() {
+                this.renderTabs();
+                this.updateMobileToggleSummary();
+                this.renderSlides();
+                this.bindEvents();
+                this.startAutoplay();
+            }
+
+            getSlidesPerView() {
+                if (window.innerWidth >= 992) return 3;
+                if (window.innerWidth >= 768) return 2;
+                return 1;
+            }
+
+            getSlideWidthPercent() {
+                if (window.innerWidth >= 992) return 33.333333;
+                if (window.innerWidth >= 768) return 50;
+                return 100;
+            }
+
+            setMobileMenuOpen(open) {
+                this.isMobileMenuOpen = open;
+                this.mobileTabToggle.setAttribute('aria-expanded', String(open));
+                this.tabsContainer.classList.toggle('is-open', open);
+            }
+
+            updateMobileToggleSummary() {
+                const activeCat = GALLERY_CATEGORIES.find((c) => c.id === this.activeCategory) || GALLERY_CATEGORIES[0];
+                const count = activeCat.id === 'all'
+                    ? GALLERY_ITEMS.length
+                    : GALLERY_ITEMS.filter((item) => item.category === activeCat.id).length;
+
+                this.mobileToggleIcon.className = `bi ${activeCat.icon}`;
+                this.mobileToggleLabel.textContent = activeCat.label;
+                this.mobileToggleCount.textContent = String(count);
+            }
+
+            renderTabs() {
+                this.tabsContainer.innerHTML = GALLERY_CATEGORIES.map((cat) => {
+                    const count = cat.id === 'all'
+                        ? GALLERY_ITEMS.length
+                        : GALLERY_ITEMS.filter((item) => item.category === cat.id).length;
+
+                    const isActive = cat.id === this.activeCategory;
+                    return `
+                        <button
+                            type="button"
+                            class="tab-btn ${isActive ? 'is-active' : ''}"
+                            data-category="${cat.id}"
+                            role="tab"
+                            aria-selected="${isActive}"
+                        >
+                            <span class="tab-btn-main">
+                                <i class="bi ${cat.icon}"></i>
+                                <span>${cat.label}</span>
+                            </span>
+                            <span class="tab-count">${count}</span>
+                        </button>
+                    `;
+                }).join('');
+            }
+
+            selectCategory(categoryId) {
+                if (this.activeCategory !== categoryId) {
+                    this.activeCategory = categoryId;
+                    this.filteredItems = categoryId === 'all'
+                        ? GALLERY_ITEMS.slice()
+                        : GALLERY_ITEMS.filter((item) => item.category === categoryId);
+
+                    this.currentIndex = 0;
+                    this.renderTabs();
+                    this.updateMobileToggleSummary();
+                    this.renderSlides();
+                    this.resetAutoplay();
+                }
+
+                if (window.innerWidth < 768) {
+                    this.setMobileMenuOpen(false);
+                }
+            }
+
+            renderSlides() {
+                const fallbackImg = 'https://placehold.co/800x550/1e1b4b/ffffff?text=Gangasagar+Mela';
+
+                if (!this.filteredItems.length) {
+                    this.sliderTrack.innerHTML = '<div class="empty-state">No photos found in this category.</div>';
+                    this.updateControls();
+                    return;
+                }
+
+                this.sliderTrack.innerHTML = this.filteredItems.map((item, idx) => `
+                    <div class="slide-item">
+                        <article
+                            class="gallery-card"
+                            data-index="${idx}"
+                            tabindex="0"
+                            role="button"
+                            aria-label="Preview ${item.title}"
+                        >
+                            <div class="card-media">
+                                <img
+                                    src="${item.image}"
+                                    alt="${item.title}"
+                                    loading="lazy"
+                                    onerror="this.src='${fallbackImg}'"
+                                >
+                                <div class="card-gradient"></div>
+                                <span class="card-pill">${item.categoryLabel}</span>
+                                <span class="card-expand" aria-hidden="true">
+                                    <i class="bi bi-arrows-fullscreen"></i>
+                                </span>
+                                <h3 class="card-heading">${item.title}</h3>
+                            </div>
+
+                            <div class="card-body">
+                                <p class="card-desc">${item.shortDesc}</p>
+                                <div class="card-footer">
+                                    <span class="card-location">
+                                        <i class="bi bi-geo-alt"></i>${item.location}
+                                    </span>
+                                    <span class="card-link">
+                                        View <i class="bi bi-arrow-right"></i>
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                `).join('');
+
+                this.updateSliderPosition(false);
+                this.updateControls();
+            }
+
+            getMaxIndex() {
+                return Math.max(0, this.filteredItems.length - this.slidesPerView);
+            }
+
+            updateSliderPosition(animate = true) {
+                const maxIdx = this.getMaxIndex();
+                if (this.currentIndex > maxIdx) this.currentIndex = maxIdx;
+                if (this.currentIndex < 0) this.currentIndex = 0;
+
+                const stepPercent = this.getSlideWidthPercent();
+                this.sliderTrack.style.transition = animate
+                    ? 'transform 0.55s cubic-bezier(0.22, 1, 0.36, 1)'
+                    : 'none';
+                this.sliderTrack.style.transform = `translate3d(-${this.currentIndex * stepPercent}%, 0, 0)`;
+
+                this.updateControls();
+            }
+
+            updateControls() {
+                const total = this.filteredItems.length;
+                const maxIdx = this.getMaxIndex();
+
+                this.prevBtn.disabled = this.currentIndex <= 0 || total <= this.slidesPerView;
+                this.nextBtn.disabled = this.currentIndex >= maxIdx || total <= this.slidesPerView;
+
+                if (total === 0) {
+                    this.counterText.textContent = 'Showing 0 photos';
+                } else {
+                    const start = this.currentIndex + 1;
+                    const end = Math.min(total, this.currentIndex + this.slidesPerView);
+                    this.counterText.textContent = `Showing ${start}–${end} of ${total} photos`;
+                }
+
+                const pageCount = maxIdx + 1;
+                if (total <= this.slidesPerView || pageCount <= 1) {
+                    this.dotsContainer.innerHTML = '';
+                    return;
+                }
+
+                let dotsHtml = '';
+                for (let i = 0; i < pageCount; i++) {
+                    const active = i === this.currentIndex;
+                    dotsHtml += `
+                        <button
+                            type="button"
+                            class="dot-btn ${active ? 'is-active' : ''}"
+                            data-slide="${i}"
+                            aria-label="Go to slide ${i + 1}"
+                            aria-selected="${active}"
+                        ></button>
+                    `;
+                }
+                this.dotsContainer.innerHTML = dotsHtml;
+            }
+
+            nextSlide() {
+                const maxIdx = this.getMaxIndex();
+                if (this.currentIndex < maxIdx) {
+                    this.currentIndex += 1;
+                } else if (this.filteredItems.length > this.slidesPerView) {
+                    this.currentIndex = 0;
+                }
+                this.updateSliderPosition(true);
+            }
+
+            prevSlide() {
+                if (this.currentIndex > 0) {
+                    this.currentIndex -= 1;
+                } else if (this.filteredItems.length > this.slidesPerView) {
+                    this.currentIndex = this.getMaxIndex();
+                }
+                this.updateSliderPosition(true);
+            }
+
+            startAutoplay() {
+                this.stopAutoplay();
+                if (!this.isAutoplay) return;
+                this.autoplayInterval = setInterval(() => {
+                    if (this.filteredItems.length > this.slidesPerView) {
+                        this.nextSlide();
+                    }
+                }, this.autoplayDelay);
+            }
+
+            stopAutoplay() {
+                if (this.autoplayInterval) {
+                    clearInterval(this.autoplayInterval);
+                    this.autoplayInterval = null;
+                }
+            }
+
+            resetAutoplay() {
+                if (this.isAutoplay) {
+                    this.startAutoplay();
+                }
+            }
+
+            openLightbox(itemIndex) {
+                if (!this.filteredItems.length) return;
+                clearTimeout(this.closeTimer);
+                this.currentModalItemIndex = itemIndex;
+                this.populateLightbox();
+
+                this.lightboxModalEl.classList.add('is-open');
+                this.lightboxModalEl.setAttribute('aria-hidden', 'false');
+
+                requestAnimationFrame(() => {
+                    this.lightboxModalEl.classList.add('is-visible');
+                });
+
+                this.stopAutoplay();
+            }
+
+            closeLightbox() {
+                this.lightboxModalEl.classList.remove('is-visible');
+                this.lightboxModalEl.setAttribute('aria-hidden', 'true');
+
+                clearTimeout(this.closeTimer);
+                this.closeTimer = setTimeout(() => {
+                    this.lightboxModalEl.classList.remove('is-open');
+                }, 200);
+
+                this.resetAutoplay();
+            }
+
+            populateLightbox() {
+                const item = this.filteredItems[this.currentModalItemIndex];
+                if (!item) return;
+
+                this.lightboxImage.src = item.image;
+                this.lightboxImage.alt = item.title;
+                this.lightboxCategory.textContent = item.categoryLabel;
+                this.lightboxDate.innerHTML = `<i class="bi bi-geo-alt-fill"></i> ${item.location}`;
+                this.lightboxTitle.textContent = item.title;
+                this.lightboxDesc.textContent = item.shortDesc;
+            }
+
+            stepLightbox(delta) {
+                const len = this.filteredItems.length;
+                if (!len) return;
+                this.currentModalItemIndex = (this.currentModalItemIndex + delta + len) % len;
+                this.populateLightbox();
+            }
+
+            bindEvents() {
+                // Mobile navbar toggle click
+                this.mobileTabToggle.addEventListener('click', () => {
+                    this.setMobileMenuOpen(!this.isMobileMenuOpen);
+                });
+
+                // Close mobile menu when clicking outside
+                document.addEventListener('click', (e) => {
+                    if (this.isMobileMenuOpen && !this.tabsNavContainer.contains(e.target)) {
+                        this.setMobileMenuOpen(false);
+                    }
+                });
+
+                // Category tab clicks
+                this.tabsContainer.addEventListener('click', (e) => {
+                    const btn = e.target.closest('.tab-btn');
+                    if (!btn) return;
+                    this.selectCategory(btn.dataset.category);
+                });
+
+                // Prev / Next buttons
+                this.prevBtn.addEventListener('click', () => {
+                    this.prevSlide();
+                    this.resetAutoplay();
+                });
+
+                this.nextBtn.addEventListener('click', () => {
+                    this.nextSlide();
+                    this.resetAutoplay();
+                });
+
+                // Pagination dots
+                this.dotsContainer.addEventListener('click', (e) => {
+                    const dot = e.target.closest('.dot-btn');
+                    if (!dot) return;
+                    this.currentIndex = Number(dot.dataset.slide);
+                    this.updateSliderPosition(true);
+                    this.resetAutoplay();
+                });
+
+                // Auto-slide toggle
+                this.autoplayToggle.addEventListener('click', () => {
+                    this.isAutoplay = !this.isAutoplay;
+                    if (this.isAutoplay) {
+                        this.autoplayDot.classList.remove('is-paused');
+                        this.autoplayLabel.textContent = 'Auto-Slide: On';
+                        this.startAutoplay();
+                    } else {
+                        this.autoplayDot.classList.add('is-paused');
+                        this.autoplayLabel.textContent = 'Auto-Slide: Off';
+                        this.stopAutoplay();
+                    }
+                });
+
+                this.sliderContainer.addEventListener('mouseenter', () => this.stopAutoplay());
+                this.sliderContainer.addEventListener('mouseleave', () => this.resetAutoplay());
+
+                this.sliderTrack.addEventListener('click', (e) => {
+                    const card = e.target.closest('.gallery-card');
+                    if (!card) return;
+                    this.openLightbox(Number(card.dataset.index));
+                });
+
+                this.sliderTrack.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        const card = e.target.closest('.gallery-card');
+                        if (!card) return;
+                        e.preventDefault();
+                        this.openLightbox(Number(card.dataset.index));
+                    }
+                });
+
+                let touchStartX = 0;
+                this.sliderViewport.addEventListener('touchstart', (e) => {
+                    touchStartX = e.changedTouches[0].screenX;
+                    this.stopAutoplay();
+                }, { passive: true });
+
+                this.sliderViewport.addEventListener('touchend', (e) => {
+                    const touchEndX = e.changedTouches[0].screenX;
+                    const diff = touchStartX - touchEndX;
+                    if (Math.abs(diff) > 45) {
+                        if (diff > 0) this.nextSlide();
+                        else this.prevSlide();
+                    }
+                    this.resetAutoplay();
+                }, { passive: true });
+
+                this.lightboxCloseBtn.addEventListener('click', () => this.closeLightbox());
+                this.lightboxModalEl.addEventListener('click', (e) => {
+                    if (e.target === this.lightboxModalEl) this.closeLightbox();
+                });
+                this.modalPrevBtn.addEventListener('click', () => this.stepLightbox(-1));
+                this.modalNextBtn.addEventListener('click', () => this.stepLightbox(1));
+
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape' && this.isMobileMenuOpen) {
+                        this.setMobileMenuOpen(false);
+                    }
+                    if (!this.lightboxModalEl.classList.contains('is-open')) return;
+                    if (e.key === 'Escape') this.closeLightbox();
+                    if (e.key === 'ArrowLeft') this.stepLightbox(-1);
+                    if (e.key === 'ArrowRight') this.stepLightbox(1);
+                });
+
+                window.addEventListener('resize', () => {
+                    if (window.innerWidth >= 768 && this.isMobileMenuOpen) {
+                        this.setMobileMenuOpen(false);
+                    }
+                    const nextPerView = this.getSlidesPerView();
+                    if (nextPerView !== this.slidesPerView) {
+                        this.slidesPerView = nextPerView;
+                    }
+                    this.updateSliderPosition(false);
+                });
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            new TabbedGallerySlider();
+        });
+    </script>
+
+</body>
+</html>
